@@ -11,4 +11,4 @@
 ![](<a href="http://ibb.co/n408fx"><img src="http://preview.ibb.co/hfwg0x/5.jpg" alt="5" border="0"></a>)
 
 
-Half of my sketchbook is filled with blind contours from everyday things, people, and scenes from a show.  These contours could be made in a real space with wire to replicate the pen marks.  The parts with patterns could be made with projections or materials.  Transparent folder paper would create interesting dynamics of color when overlapped.  The sculptures would touch the ceiling and the floor.
+Half of my sketchbook is filled with blind contours from everyday things, people, and scenes from a show.  These contours could be made in a real space with wire to replicate the pen marks.  The parts with patterns could be made with projections or materials.  Transparent folder paper would create interesting dynamics of color when overlapped.  The sculptures would reach the ceiling and the floor.
