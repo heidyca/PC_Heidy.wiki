@@ -1,4 +1,4 @@
-Found Object: 
+![](PC_Heidy/IMG_0157.jpg)Found Object: 
 bottle caps
 
 Concept: 
