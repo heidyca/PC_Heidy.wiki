@@ -1,1 +1,13 @@
-Welcome to the PC_Heidy wiki!
+Found Object: 
+bottle caps
+
+Concept: 
+For my midterm I want to make a group of lily pads move using a motor.  Lily pads float on calm water such as ponds and they move almost like a unit.  The bottle caps will be the lily pads and they will be connected using wire.  The end of the wire will be attached to the motor and as the motor spins so do the bottle caps.  Lily pads have long stems that are connected to mud so they don’t really move much unless there is an outside force.  This is why I will have either a button or touch sensor to control the motor.  Processing will show the stems of the lily pads moving when the button is pressed.  The stems will be drawn on illustrator and be presented on processing using arrays so it’s like an animation.
+
+(fun fact: The Lily pads are a safe spot for frogs, turtles, and snails.)
+
+Materials:
+ bottle caps, green transparent paper folder paper from Staples, wire (in jewelry box), motor, button or touch sensor
+
+
+![](https://imagesvc.timeincapp.com/v3/mm/image?url=http%3A%2F%2Fcdn-image.travelandleisure.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2F1600x1000%2Fpublic%2F1515605110%2FParaguay-River-giant-water-lilies-LILYPADS0118.jpg%3Fitok%3DFg5QILW3&w=700&q=85)
