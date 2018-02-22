@@ -12,4 +12,3 @@ Materials:
 
 ![](https://imagesvc.timeincapp.com/v3/mm/image?url=http%3A%2F%2Fcdn-image.travelandleisure.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2F1600x1000%2Fpublic%2F1515605110%2FParaguay-River-giant-water-lilies-LILYPADS0118.jpg%3Fitok%3DFg5QILW3&w=700&q=85)
 
-PC_Heidy/IMG_0157.jpg
