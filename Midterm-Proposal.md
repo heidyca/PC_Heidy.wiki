@@ -20,7 +20,7 @@ Materials:
 NEW MIDTERM PROPOSAL
 Found Object: Canvas 
 
-X-rays are used to examine paintings to see if there is anything underneath besides the painting that we see.  Sometimes X-rays reveal interesting under paintings, especially if an artist changes what they decide to paint.  For my midterms I want to place a light sensor underneath a canvas to trigger the reveal of the underpainting.  
+X-rays are used to examine paintings to see if there is anything underneath besides the painting that we see.  Sometimes X-rays reveal interesting under paintings, especially if an artist changes what they decide to paint.  For my midterm I want to place a light sensor underneath a canvas to trigger the reveal of the underpainting that would projected onto the wall using Processing.  On Processing I want to have an array list that would go through a slow reveal of the underpainting. 
 
 
 <a href="http://ibb.co/gai9Vx"><img src="http://preview.ibb.co/mNwUVx/IMG_0200.jpg" alt="IMG_0200" border="0"></a>
