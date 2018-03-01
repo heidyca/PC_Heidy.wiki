@@ -28,6 +28,8 @@ X-rays are used to examine paintings to see if there is anything underneath besi
 <a href="http://ibb.co/nq6rcc"><img src="http://preview.ibb.co/dD7KVx/IMG_0199.png" alt="IMG_0199" border="0"></a>
 
 
+
+
 NEW MIDTERM PROPOSAL PART 3
 Concept:  I like the idea of tinker boxes having little scenes so for my midterm I want to extend one of the short studies.  I would make three hot air balloons.  There would be three motors total and each one would control the balloon part and have them spin.  There would be wire arcs going from one side of the box that would have clouds (cotton balls) hanging from string. The arduino would be hidden in the box.  Processing would play music like a tinker box.
 
