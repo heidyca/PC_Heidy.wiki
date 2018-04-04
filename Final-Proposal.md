@@ -1,3 +1,3 @@
-Concept:  For my final project I want to create a standing sculpture of someone but only the clothes would be there.  The idea is that someone is there but not really.    The distance sensor would be located on the belt.
+Concept:  For my final project I want to create a standing sculpture of someone but only the clothes would be there. The idea is that someone is there but not really. As soon as someone gets closer the sculpture will react. The distance sensor would be located on the belt or pants.
 
 ![](<a href="http://ibb.co/d0UtGc"><img src="http://preview.ibb.co/iHqN9x/unnamed_1.jpg" alt="unnamed_1" border="0"></a> <a href="http://ibb.co/fMvppx"><img src="http://preview.ibb.co/e4kB2H/unnamed.jpg" alt="unnamed" border="0"></a>)
