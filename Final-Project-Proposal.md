@@ -1,11 +1,12 @@
-**Concept**:  For my final project I want to create a standing sculpture of someone but only the clothes would be there. The idea is that someone is there but you don't notice until you get too close. As soon as someone gets closer the sculpture will react or different faces will be projected where the head would be. ( too close= uncomfortable, far= comfortable)  The distance sensor would be located on the belt or pants.
+**Concept**:  For my final project I want to create a standing sculpture of someone but only the clothes would be there. The idea is that someone is there but you don't notice until you get too close. As soon as someone gets closer the sculpture will react so the breathing rate will increase or different faces will be projected where the head would be. ( too close= uncomfortable, far= comfortable)  The distance sensor would be located on the belt or pants.  The project will be in the corner so that the shirt and pants can be held up.
 
 **Materials**: distance sensor, shirt, pants, paper mache materials (glue/newspaper), projector
 
-**Things** to learn/research: how to use sensor, figure out how I am going to paper cache, maybe use TouchDesigner for the projections?
+**Things** to learn/research: how to use sensor, figure out how I am going to paper cache, maybe use TouchDesigner for the projections if I use projections, air pump if I do the fast breathing 
 
 **Research**:
 [sensor](https://www.adafruit.com/product/1031),
+[video example](https://www.youtube.com/watch?v=pbqOaFwJIOA),
 [example](https://i.pinimg.com/736x/be/fc/b5/befcb52816abbeed55bb7fe1eafd4321--deviant-art-photoshop.jpg),
 [example](https://pics.me.me/when-youre-tired-of-people-standing-too-close-to-you-22179375.png)
 
