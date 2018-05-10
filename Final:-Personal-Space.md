@@ -1,4 +1,4 @@
-
-[video ](https://vimeo.com/269078858)
+The sculptural part of _Personal Space_ is a paper mache body that stands on a rug.  The sculpture has a distance sensor where the buttons of the pants are and it measures how close the viewer is to the sculpture. The closer the viewer is to the body, the more distorted the projected face becomes and the red led turns on when the viewer is within 150 centimeters of the sculpture. The concept behind the piece is the idea of personal space. Sometimes people aren't aware of others personal space so by projecting huge faces and having a red LED, the viewer is made aware that they are invading a space. 
+[video documentation with projections ](https://vimeo.com/269078858)
 
 ![](<a href="https://ibb.co/cOitfd"><img src="https://preview.ibb.co/innKLd/IMG_0014.jpg" alt="IMG_0014" border="0"></a> <a href="https://ibb.co/eSxaty"><img src="https://preview.ibb.co/gspARJ/IMG_0021.jpg" alt="IMG_0021" border="0"></a> <a href="https://ibb.co/fbHEmJ"><img src="https://preview.ibb.co/bW676J/IMG_0033.jpg" alt="IMG_0033" border="0"></a> <a href="https://ibb.co/gJ8LRJ"><img src="https://preview.ibb.co/fdqpLd/IMG_0038.jpg" alt="IMG_0038" border="0"></a><br />
